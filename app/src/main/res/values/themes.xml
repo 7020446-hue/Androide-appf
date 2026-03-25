@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.BodyProductivity" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_status</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+</resources>
